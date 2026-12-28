@@ -1,0 +1,13 @@
+*.log
+*.vcd
+*.fsdb
+*.key
+work/
+simv*
+csrc/
+DVEfiles/
+ucli.key
+vc_hdrs.h
+coverage_report/
+*.vdb/
+~$*.xlsx
